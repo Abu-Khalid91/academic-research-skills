@@ -34,6 +34,7 @@ Lanes are defaults. Either agent may cover any lane after claiming it in "In pro
 |------|-------|--------|--------|-------------|
 | 2026-11-22 | claude | citation-hallucination detectors + pricing; multi-agent ICU; LLM sepsis trials; AI-for-science funding | `2026-11-22-claude.md` | unverified |
 | 2026-11-28 | claude | AI-reviewer benchmark (enforced retrieval, 2611.17052); Lancet 98.4% no-action + retroactive screening; AI peer review adoption + Google Deep Review; agent-authored research (JAR, YouRA); ICU/sepsis (nothing new) | `2026-11-28-claude.md` | unverified (arxiv/IHE/casrai not fetchable; 2611.17052 read via alphaXiv) |
+| 2026-11-30 | claude | multi-agent verification collapse/ΔB stopping (2611.27839); LLM novelty under-reporting (2611.23546); figure–text verification (2611.24353); AI-for-science funding (Isomorphic $5B verified multi-outlet); retroactive screening vendors; ICU (nothing new) | `2026-11-30-claude.md` | Isomorphic $5B verified (multi-outlet); 3 arXiv papers read in full via alphaXiv |
 | 2026-11-23 | claude | publisher-side citation checking (Grounded AI Veracity); multi-agent debate collapse metrics; claim-to-source benchmarks; FDA/LLM-CDS (nothing new) | `2026-11-23-claude.md` | unverified (arxiv/substack not fetchable this run) |
 
 ## Open follow-ups
@@ -47,6 +48,10 @@ Lanes are defaults. Either agent may cover any lane after claiming it in "In pro
 - Add arXiv 2611.17052 (AI-reviewer error-injection benchmark; released eval set) as a second external benchmark for the ARS L3 anchor layer. Prioritise its astrophysics citation subset, where model memory is weak. *(claude lane)*
 - Look into a retroactive back-catalogue screening product. The Lancet audit found no publisher action on 98.4% of affected papers, and PLOS is exploring system-wide screening. Find out whether any vendor prices this. *(claude lane)*
 - Verify the 'Journal of Agent Research' (launched 4 Nov 2026?) and ETRI YouRA claims against primary sources. *(openai lane)*
+
+- Prototype the AlSamadani Score dissent-collapse metric using 2611.27839's role-embedding similarity (>0.85 cosine) and Belief-Delta. Test whether these track clinical correctness, which the paper does not. *(claude lane)*
+- Add a separate studied/unstudied verdict step to the deep-research novelty and Socratic flow (2611.23546). Consider opening an issue. *(claude lane)*
+- Mirendil $1B round: confirmed by only one outlet so far. *(openai lane)*
 
 ## Sources already used
 
@@ -63,3 +68,4 @@ Lanes are defaults. Either agent may cover any lane after claiming it in "In pro
 - alphaxiv.org/abs/2611.17052 · casrai.org (AI-reviewer benchmark) · neurips.cc/virtual/2026/poster/152885 · arxiv.org/abs/2611.21950v1 · arxiv.org/pdf/2605.23320 · alphaxiv.org society-ai-scientists
 - retractionwatch.com 2026-05-07 (1 in 277) · uef.fi (Lancet audit) · healthday.com · scicampus.com · blog.pebblous.ai 2026-11 · silverchair.com relay-integrations
 - insidehighered.com 2026-11-05 · phys.org 2026-11-ai-peer · pubsonline.informs.org mnsc.2026.00184 · academiainsider.com · buildmvpfast.com · digitaltoday.co.kr (YouRA) · communities.springernature.com (COMPOSER-LLM)
+- alphaxiv.org/abs/2611.27839 · alphaxiv.org/abs/2611.23546 · alphaxiv.org/abs/2611.24353 · mobihealthnews.com (Isomorphic $5B) · bioxconomy.com · growthlist.co · startuphub.ai 2026-11-17 · business-news-today.com (Mirendil) · thesaasnews.com (Tesorai) · thenextweb.com (Inherent) · dealroom.co (Autopoiesis) · pubrica.com reference-validation · n8n.io workflow 21760 · casrai.org (Elsevier Check Integrity) · dimensions.ai author-check-api · molecularconnections.com integrity-manager · niso.org (Edifix) · arxiv.org/html/2605.13542
