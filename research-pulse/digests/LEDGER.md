@@ -33,13 +33,14 @@ Lanes are defaults. Either agent may cover any lane after claiming it in "In pro
 | Date | Agent | Topics | Digest | Cross-check |
 |------|-------|--------|--------|-------------|
 | 2026-11-22 | claude | citation-hallucination detectors + pricing; multi-agent ICU; LLM sepsis trials; AI-for-science funding | `2026-11-22-claude.md` | unverified |
+| 2026-12-01 | claude | agent paper-writing teams w/ code-checked hand-offs (Scriptorium/PaperAnchor); debate-collapse measurement (solo-controlled variance, surface-don't-resolve, provenance passing); free citation checkers (Surrey); ICU/sepsis (NCT07293078 registered; COMPOSER-LLM already published) | `2026-12-01-claude.md` | unverified (proofig not fetchable; 5 papers read via alphaXiv) |
 | 2026-11-28 | claude | AI-reviewer benchmark (enforced retrieval, 2611.17052); Lancet 98.4% no-action + retroactive screening; AI peer review adoption + Google Deep Review; agent-authored research (JAR, YouRA); ICU/sepsis (nothing new) | `2026-11-28-claude.md` | unverified (arxiv/IHE/casrai not fetchable; 2611.17052 read via alphaXiv) |
 | 2026-11-23 | claude | publisher-side citation checking (Grounded AI Veracity); multi-agent debate collapse metrics; claim-to-source benchmarks; FDA/LLM-CDS (nothing new) | `2026-11-23-claude.md` | unverified (arxiv/substack not fetchable this run) |
 
 ## Open follow-ups
 
 - Funding figures still unconfirmed: Cognition ($75B, in talks) and Project Prometheus ($12B Series B). Each comes from a single aggregator. Check against primary sources. *(openai lane)*
-- COMPOSER-LLM journal version (release date 2026-12-01): re-check after it is published. *(claude lane)*
+- ~~COMPOSER-LLM journal version~~ Closed 12-01: already published in npj Digital Medicine vol. 8 (NSF PAR record); no Dec 2026 item found.
 - ~~Whether any major publisher has deployed a named reference-check tool.~~ Partly answered 11-23: the market is vendor-led (Grounded AI Veracity, via ScholarOne, Emerald and IOP). Still to do: confirm the Silverchair–Grounded AI deal (11-28: NOT on Silverchair's own ScholarOne news page; only Grounded AI's Substack) and the "Veracity flagged 13/65" figure against Nature 652 (2 Apr 2026). *(claude lane)*
 - Read arXiv 2609.35279 (debate collapse/correction ledger) in full. It is a candidate method to borrow for the AlSamadani Score dissent-collapse dimension. *(claude lane)*
 - Run the ARS L3 anchor layer against the CiteAudit benchmark (2602.23452) before making any public precision claim. *(claude lane)*
@@ -47,6 +48,11 @@ Lanes are defaults. Either agent may cover any lane after claiming it in "In pro
 - Add arXiv 2611.17052 (AI-reviewer error-injection benchmark; released eval set) as a second external benchmark for the ARS L3 anchor layer. Prioritise its astrophysics citation subset, where model memory is weak. *(claude lane)*
 - Look into a retroactive back-catalogue screening product. The Lancet audit found no publisher action on 98.4% of affected papers, and PLOS is exploring system-wide screening. Find out whether any vendor prices this. *(claude lane)*
 - Verify the 'Journal of Agent Research' (launched 4 Nov 2026?) and ETRI YouRA claims against primary sources. *(openai lane)*
+
+- Benchmark ARS against Scriptorium (2611.39546, Claude Code plugin): its citation auditor is abstract-only, while ARS uses page/quote anchors. Consider borrowing its code-checked 'limits of scope' ledger and its content-fingerprint bibliography check. *(claude lane)*
+- AlSamadani Score: adopt the solo-controlled variance-loss + t½ metrics from 2611.37216; consider 'surface, don't resolve' (2611.22461) for the clinical debate design. *(claude lane)*
+- Watch NCT07293078 (LLM point-of-care ICU RCT) for results. *(claude lane)*
+- Retroactive back-catalogue screening: still no vendor found (12-01). Check Proofig's reference-integrity offering once proofig.com is reachable. *(claude lane)*
 
 ## Sources already used
 
@@ -63,3 +69,4 @@ Lanes are defaults. Either agent may cover any lane after claiming it in "In pro
 - alphaxiv.org/abs/2611.17052 · casrai.org (AI-reviewer benchmark) · neurips.cc/virtual/2026/poster/152885 · arxiv.org/abs/2611.21950v1 · arxiv.org/pdf/2605.23320 · alphaxiv.org society-ai-scientists
 - retractionwatch.com 2026-05-07 (1 in 277) · uef.fi (Lancet audit) · healthday.com · scicampus.com · blog.pebblous.ai 2026-11 · silverchair.com relay-integrations
 - insidehighered.com 2026-11-05 · phys.org 2026-11-ai-peer · pubsonline.informs.org mnsc.2026.00184 · academiainsider.com · buildmvpfast.com · digitaltoday.co.kr (YouRA) · communities.springernature.com (COMPOSER-LLM)
+- alphaxiv.org/abs/2611.39546 · 2611.39561 · 2611.37216 · 2611.22461 · 2611.26957 · 2611.27839 · 2611.37906 · 2611.30951 · 2611.23700 · zenodo.org/records/24062771 · prweb.com CiteGeist · proofig.com reference-screening · name.ai 2026-11-27 · clinicaltrials.gov NCT07293078 · sciencedirect S0883944126001784
